@@ -68,6 +68,7 @@ else
         --enable-decoder=pcm_s16le
         --enable-decoder=opus
         --enable-decoder=aac
+        --enable-encoder=aac
         --enable-decoder=flac
         --enable-decoder=png
         --enable-protocol=file
